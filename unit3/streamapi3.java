@@ -6,6 +6,9 @@ public class streamapi3 {
         l1.stream().distinct().skip(2).limit(4).forEach(System.out::println);
         long c=l1.stream().count();
         System.out.println(c);
+
+        Object ar[]=l1.stream().toArray();
+        System.out.println(Arrays.toString(ar));
         
     }
 }
